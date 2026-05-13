@@ -1,0 +1,1 @@
+$t=App\Models\SupportTicket::create(['user_id'=,'name'= Test','email'=,'subject'= Test','ticket'=,99999),'priority'=,'status'=,'last_reply'=;

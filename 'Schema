@@ -1,0 +1,1 @@
+$m=App\Models\SupportMessage::create(['supportticket_id'=,'id'),'message'= test message']);

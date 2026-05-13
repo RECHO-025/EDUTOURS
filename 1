@@ -1,0 +1,1 @@
+dump(DB::select('SELECT id, COUNT(*) c FROM admin_notifications GROUP BY id HAVING COUNT(*)  ORDER BY id')); dump(DB::select('SELECT id, user_id, title, created_at FROM admin_notifications ORDER BY created_at DESC LIMIT 20')); 
